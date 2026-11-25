@@ -16,22 +16,24 @@ import '../styles/command-center.css'
 /* ---------- PORTFOLIO SEED (demoted to a strip) ---------- */
 /* Positions pulled from the connected brokerage; live quotes via /api/quote. */
 const seedBook = [
-  { sym: 'AAPL', name: 'APPLE',            yh: 'AAPL', qty: -3500, avg: 268.702982,   last: 346.100006,    prevClose: 348.51 },
-  { sym: 'ASML', name: 'ASML HOLDING',     yh: 'ASML', qty: -440,  avg: 1564.640070,  last: 1567.170044,   prevClose: 1507.85 },
-  { sym: 'BSX', name: 'BOSTON SCIENTIFIC', yh: 'BSX', qty: 3416,   avg: 73.175,       last: 44.200001,     prevClose: 44.70 },
-  { sym: 'CAT', name: 'CATERPILLAR',       yh: 'CAT', qty: -240,   avg: 981.504457,   last: 603.000000,    prevClose: 584.57 },
-  { sym: 'COST', name: 'COSTCO',           yh: 'COST', qty: -510,  avg: 948.973608,   last: 1065.979980,   prevClose: 1066.14 },
-  { sym: 'DELL', name: 'DELL TECHNOLOGIES', yh: 'DELL', qty: -1560, avg: 457.880007,  last: 359.299988,    prevClose: 334.38 },
-  { sym: 'FISV', name: 'FISERV',           yh: 'FISV', qty: 1543,  avg: 64.803733,    last: 62.619999,     prevClose: 63.32 },
-  { sym: 'GOOG', name: 'ALPHABET',         yh: 'GOOG', qty: -4000, avg: 331.486672,   last: 288.239990,    prevClose: 284.92 },
-  { sym: 'MDT', name: 'MEDTRONIC',         yh: 'MDT', qty: 13000,  avg: 76.661717,    last: 100.489998,    prevClose: 101.59 },
-  { sym: 'NFLX', name: 'NETFLIX',          yh: 'NFLX', qty: -10000,avg: 73.222288,    last: 62.950001,     prevClose: 63.26 },
-  { sym: 'OKLO', name: 'OKLO',             yh: 'OKLO', qty: -600,  avg: 174.296667,   last: 26.420000,     prevClose: 25.09 },
-  { sym: 'SBUX', name: 'STARBUCKS',        yh: 'SBUX', qty: -1200, avg: 114.746808,   last: 109.150002,    prevClose: 109.95 },
-  { sym: 'SNDK', name: 'SANDISK',          yh: 'SNDK', qty: -120,  avg: 1603.034862,  last: 930.000000,    prevClose: 859.99 },
-  { sym: 'UNH', name: 'UNITEDHEALTH',      yh: 'UNH', qty: 15834,  avg: 294.204548,   last: 402.500000,    prevClose: 405.12 },
+  { sym: 'AAPL', name: 'APPLE',            yh: 'AAPL', qty: -3500, avg: 268.702982,   last: 350.600006,    prevClose: 354.07 },
+  { sym: 'ASML', name: 'ASML HOLDING',     yh: 'ASML', qty: -440,  avg: 1564.640070,  last: 1272.819946,   prevClose: 1336.06 },
+  { sym: 'BSX', name: 'BOSTON SCIENTIFIC', yh: 'BSX', qty: 3416,   avg: 73.175,       last: 44.220001,     prevClose: 44.14 },
+  { sym: 'CAT', name: 'CATERPILLAR',       yh: 'CAT', qty: -240,   avg: 981.504457,   last: 525.000000,    prevClose: 540.63 },
+  { sym: 'COST', name: 'COSTCO',           yh: 'COST', qty: -510,  avg: 948.973608,   last: 1092.010010,   prevClose: 1091.71 },
+  { sym: 'DELL', name: 'DELL TECHNOLOGIES', yh: 'DELL', qty: -2060, avg: 381.756528,  last: 273.899994,    prevClose: 295.28 },
+  { sym: 'FISV', name: 'FISERV',           yh: 'FISV', qty: 1543,  avg: 64.803733,    last: 58.500000,     prevClose: 58.62 },
+  { sym: 'GOOG', name: 'ALPHABET',         yh: 'GOOG', qty: -4000, avg: 331.486672,   last: 267.500000,    prevClose: 276.58 },
+  { sym: 'MDT', name: 'MEDTRONIC',         yh: 'MDT', qty: 13000,  avg: 76.661717,    last: 96.510002,     prevClose: 96.13 },
+  { sym: 'MU', name: 'MICRON',             yh: 'MU', qty: -250,    avg: 653.468224,   last: 591.669983,    prevClose: 629.79 },
+  { sym: 'NFLX', name: 'NETFLIX',          yh: 'NFLX', qty: -10000,avg: 73.222288,    last: 58.299999,     prevClose: 58.87 },
+  { sym: 'NVDA', name: 'NVIDIA',           yh: 'NVDA', qty: -800,  avg: 158.926723,   last: 147.490005,    prevClose: 155.38 },
+  { sym: 'OKLO', name: 'OKLO',             yh: 'OKLO', qty: -600,  avg: 174.296667,   last: 18.490000,     prevClose: 19.20 },
+  { sym: 'PANW', name: 'PALO ALTO NETWORKS', yh: 'PANW', qty: -2000, avg: 350.932435, last: 336.980011,    prevClose: 352.99 },
+  { sym: 'SBUX', name: 'STARBUCKS',        yh: 'SBUX', qty: -1200, avg: 114.746808,   last: 105.010002,    prevClose: 106.38 },
+  { sym: 'UNH', name: 'UNITEDHEALTH',      yh: 'UNH', qty: 15834,  avg: 294.204548,   last: 339.320007,    prevClose: 341.88 },
 ]
-const netLiqSeed = 10232276.88
+const netLiqSeed = 9730432.94
 
 /* Thesis map — which positions belong to which bet. Anything unmapped
    falls into IDIO automatically, so new positions never break it.
@@ -400,44 +402,41 @@ function MoonIcon({ age, size = 13 }) {
 /* Schedule from the connected Google Calendar. SCHEDULE_FOR stamps the
    day it was synced for — past that date the panel says so instead of
    showing another day's events as today's. Agent refreshes both daily. */
-const SCHEDULE_FOR = '2026-11-11'
+const SCHEDULE_FOR = '2026-11-25'
 const seedSchedule = [
   { start: '07:00', end: '08:00', title: 'GMG meeting' },
   { start: '09:00', end: '09:45', title: 'Run workout (alternating A/B)' },
-  { start: '09:30', end: '11:30', title: 'Encon Heating & AC technician', note: 'Encon, Riverside CT' },
-  { start: '10:00', end: '11:00', title: 'Partnership Update and Refinancing Outlook', note: 'Kevin Trexler · Teams' },
-  { start: '14:00', end: '17:00', title: 'Cook paella' },
-  { start: '19:00', end: '20:00', title: 'Hangout with cookie' },
+  { start: '14:00', end: '16:00', title: 'Trim & season Thanksgiving brisket' },
+  { start: '16:00', end: '16:45', title: 'Neil - Piano lesson', note: 'Candida · online' },
+  { start: '16:45', end: '18:15', title: 'Light Big Green Egg XL & start brisket smoke' },
 ]
 
 /* Week ahead — each row carries its real date so stale days drop off. */
 const seedWeek = [
-  { iso: '2026-11-12', day: 'THU', date: '12', items: [
-    { t: '08:00', s: 'NBIS earnings call (short)', hot: true },
-    { t: '12:00', s: 'Lunch w/ Lori & Alex · Little Pub Wilton' },
-    { t: '15:00', s: 'Hangout with Piyush' },
-    { t: '16:00', s: 'Rehearsal w/ ensemble · Ripley-Grier' },
+  { iso: '2026-11-26', day: 'THU', date: '26', items: [
+    { t: '06:00', s: 'Wrap brisket, raise EGG to 260–275°F' },
+    { t: '09:30', s: 'Pull brisket & start hot hold' },
+    { t: '14:00', s: 'Slice & serve Thanksgiving brisket' },
   ]},
-  { iso: '2026-11-13', day: 'FRI', date: '13', items: [
+  { iso: '2026-11-27', day: 'FRI', date: '27', items: [
     { t: '09:00', s: 'Easy 5K run' },
-    { t: '16:00', s: 'Dress rehearsal · Christ & St Stephen’s' },
+    { t: '11:00', s: 'Christmas tree sale' },
   ]},
-  { iso: '2026-11-14', day: 'SAT', date: '14', items: [
+  { iso: '2026-11-28', day: 'SAT', date: '28', items: [
     { t: '09:00', s: 'Long run' },
-    { t: '15:00', s: 'Candida concert' },
-    { t: '16:00', s: 'Music Mundi 2026 concert' },
   ]},
-  { iso: '2026-11-16', day: 'MON', date: '16', items: [
+  { iso: '2026-11-30', day: 'MON', date: '30', items: [
     { t: '07:00', s: 'Greenwich Central Men’s Meeting' },
     { t: '09:00', s: 'Easy 5K run' },
+    { t: '14:00', s: 'Susan orthodontist · Riverside', hot: true },
   ]},
-  { iso: '2026-11-17', day: 'TUE', date: '17', items: [
+  { iso: '2026-12-01', day: 'TUE', date: '01', items: [
     { t: '10:15', s: 'Piano lesson' },
-    { t: '11:00', s: 'PMP Board Meeting Q3 · Scopia NYC', hot: true },
   ]},
-  { iso: '2026-11-18', day: 'WED', date: '18', items: [
+  { iso: '2026-12-02', day: 'WED', date: '02', items: [
     { t: '07:00', s: 'GMG meeting' },
     { t: '09:00', s: 'Run workout (A/B)' },
+    { t: '15:00', s: 'Haircut with Naomi' },
   ]},
 ]
 
