@@ -16,24 +16,24 @@ import '../styles/command-center.css'
 /* ---------- PORTFOLIO SEED (demoted to a strip) ---------- */
 /* Positions pulled from the connected brokerage; live quotes via /api/quote. */
 const seedBook = [
-  { sym: 'AAPL', name: 'APPLE',            yh: 'AAPL', qty: -3500, avg: 268.702982,   last: 359.250000,    prevClose: 355.58 },
-  { sym: 'ASML', name: 'ASML HOLDING',     yh: 'ASML', qty: -440,  avg: 1564.640070,  last: 1322.180054,   prevClose: 1303.08 },
-  { sym: 'BSX', name: 'BOSTON SCIENTIFIC', yh: 'BSX', qty: 3416,   avg: 73.175,       last: 45.570000,     prevClose: 45.12 },
-  { sym: 'CAT', name: 'CATERPILLAR',       yh: 'CAT', qty: -240,   avg: 981.504457,   last: 562.000000,    prevClose: 543.69 },
-  { sym: 'COST', name: 'COSTCO',           yh: 'COST', qty: -510,  avg: 948.973608,   last: 1099.489990,   prevClose: 1086.81 },
-  { sym: 'DELL', name: 'DELL TECHNOLOGIES', yh: 'DELL', qty: -2060, avg: 381.756528,  last: 314.350006,    prevClose: 297.06 },
-  { sym: 'FISV', name: 'FISERV',           yh: 'FISV', qty: 1543,  avg: 64.803733,    last: 61.549999,     prevClose: 59.78 },
-  { sym: 'GOOG', name: 'ALPHABET',         yh: 'GOOG', qty: -4000, avg: 331.486672,   last: 273.579987,    prevClose: 270.98 },
-  { sym: 'MDT', name: 'MEDTRONIC',         yh: 'MDT', qty: 13000,  avg: 76.661717,    last: 95.139999,     prevClose: 96.06 },
-  { sym: 'MU', name: 'MICRON',             yh: 'MU', qty: -250,    avg: 653.468224,   last: 645.659973,    prevClose: 601.25 },
-  { sym: 'NFLX', name: 'NETFLIX',          yh: 'NFLX', qty: -10000,avg: 73.222288,    last: 60.720001,     prevClose: 59.41 },
-  { sym: 'NVDA', name: 'NVIDIA',           yh: 'NVDA', qty: -800,  avg: 158.926723,   last: 149.800003,    prevClose: 149.30 },
-  { sym: 'OKLO', name: 'OKLO',             yh: 'OKLO', qty: -600,  avg: 174.296667,   last: 20.870001,     prevClose: 19.47 },
-  { sym: 'PANW', name: 'PALO ALTO NETWORKS', yh: 'PANW', qty: -2000, avg: 350.932435, last: 368.269989,    prevClose: 356.14 },
-  { sym: 'SBUX', name: 'STARBUCKS',        yh: 'SBUX', qty: -1200, avg: 114.746808,   last: 109.089996,    prevClose: 107.74 },
-  { sym: 'UNH', name: 'UNITEDHEALTH',      yh: 'UNH', qty: 15834,  avg: 294.204548,   last: 351.899994,    prevClose: 346.19 },
+  { sym: 'AAPL', name: 'APPLE',            yh: 'AAPL', qty: -3500, avg: 268.702982,   last: 357.440002,   prevClose: 358.54 },
+  { sym: 'ASML', name: 'ASML HOLDING',     yh: 'ASML', qty: -440,  avg: 1564.640070,  last: 1342.239990,  prevClose: 1325.82 },
+  { sym: 'BSX', name: 'BOSTON SCIENTIFIC', yh: 'BSX', qty: 3416,   avg: 73.175,       last: 45.240002,    prevClose: 45.25 },
+  { sym: 'CAT', name: 'CATERPILLAR',       yh: 'CAT', qty: -240,   avg: 981.504457,   last: 572.989990,   prevClose: 561.74 },
+  { sym: 'COST', name: 'COSTCO',           yh: 'COST', qty: -510,  avg: 948.973608,   last: 1095.229980,  prevClose: 1097.81 },
+  { sym: 'DELL', name: 'DELL TECHNOLOGIES', yh: 'DELL', qty: -2060, avg: 381.756528,  last: 325.000000,   prevClose: 316.96 },
+  { sym: 'FISV', name: 'FISERV',           yh: 'FISV', qty: 1543,  avg: 64.803733,    last: 60.669998,    prevClose: 61.49 },
+  { sym: 'GOOG', name: 'ALPHABET',         yh: 'GOOG', qty: -4000, avg: 331.486672,   last: 277.589996,   prevClose: 272.44 },
+  { sym: 'MDT', name: 'MEDTRONIC',         yh: 'MDT', qty: 13000,  avg: 76.661717,    last: 95.410004,    prevClose: 95.41 },
+  { sym: 'MU', name: 'MICRON',             yh: 'MU', qty: -250,    avg: 653.468224,   last: 677.963501,   prevClose: 646.95 },
+  { sym: 'NFLX', name: 'NETFLIX',          yh: 'NFLX', qty: -10000,avg: 73.222288,    last: 60.869999,    prevClose: 60.93 },
+  { sym: 'NVDA', name: 'NVIDIA',           yh: 'NVDA', qty: -800,  avg: 158.926723,   last: 149.179993,   prevClose: 150.49 },
+  { sym: 'OKLO', name: 'OKLO',             yh: 'OKLO', qty: -600,  avg: 174.296667,   last: 21.410000,    prevClose: 20.85 },
+  { sym: 'PANW', name: 'PALO ALTO NETWORKS', yh: 'PANW', qty: -2000, avg: 350.932435, last: 376.250000,   prevClose: 366.76 },
+  { sym: 'SBUX', name: 'STARBUCKS',        yh: 'SBUX', qty: -1200, avg: 114.746808,   last: 108.849998,   prevClose: 108.80 },
+  { sym: 'UNH', name: 'UNITEDHEALTH',      yh: 'UNH', qty: 15834,  avg: 294.204548,   last: 352.170013,   prevClose: 351.41 },
 ]
-const netLiqSeed = 9634665.87
+const netLiqSeed = 9571926.29
 
 /* Thesis map — which positions belong to which bet. Anything unmapped
    falls into IDIO automatically, so new positions never break it.
@@ -402,18 +402,15 @@ function MoonIcon({ age, size = 13 }) {
 /* Schedule from the connected Google Calendar. SCHEDULE_FOR stamps the
    day it was synced for — past that date the panel says so instead of
    showing another day's events as today's. Agent refreshes both daily. */
-const SCHEDULE_FOR = '2026-11-28'
+const SCHEDULE_FOR = '2026-11-30'
 const seedSchedule = [
-  { start: '09:00', end: '10:00', title: 'Long run', note: 'Easy 10:45–11:15/mi' },
+  { start: '07:00', end: '08:00', title: 'Greenwich Central Men’s Meeting', note: 'TV host' },
+  { start: '09:00', end: '09:45', title: 'Easy 5K run', note: '10:30–11:00/mi, HR under 155' },
+  { start: '14:00', end: '15:00', title: 'Susan orthodontist', note: 'Riverside orthodontist' },
 ]
 
 /* Week ahead — each row carries its real date so stale days drop off. */
 const seedWeek = [
-  { iso: '2026-11-30', day: 'MON', date: '30', items: [
-    { t: '07:00', s: 'Greenwich Central Men’s Meeting' },
-    { t: '09:00', s: 'Easy 5K run' },
-    { t: '14:00', s: 'Susan orthodontist · Riverside', hot: true },
-  ]},
   { iso: '2026-12-01', day: 'TUE', date: '01', items: [
     { t: '10:15', s: 'Piano lesson' },
   ]},
@@ -431,6 +428,14 @@ const seedWeek = [
   ]},
   { iso: '2026-12-05', day: 'SAT', date: '05', items: [
     { t: '09:00', s: 'Long run' },
+  ]},
+  { iso: '2026-12-06', day: 'SUN', date: '06', items: [
+    { t: '09:45', s: 'Family lighting the wreath' },
+    { t: '13:00', s: 'Bengals at Browns' },
+  ]},
+  { iso: '2026-12-07', day: 'MON', date: '07', items: [
+    { t: '07:00', s: 'Greenwich Central Men’s Meeting' },
+    { t: '09:00', s: 'Easy 5K run' },
   ]},
 ]
 
