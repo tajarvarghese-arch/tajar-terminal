@@ -16,24 +16,24 @@ import '../styles/command-center.css'
 /* ---------- PORTFOLIO SEED (demoted to a strip) ---------- */
 /* Positions pulled from the connected brokerage; live quotes via /api/quote. */
 const seedBook = [
-  { sym: 'AAPL', name: 'APPLE', yh: 'AAPL', qty: -3500, avg: 268.702982, last: 353.760010, prevClose: 351.19 },
-  { sym: 'ASML', name: 'ASML HOLDING', yh: 'ASML', qty: -440, avg: 1564.640070, last: 1309.020020, prevClose: 1332.50 },
-  { sym: 'BSX', name: 'BOSTON SCIENTIFIC', yh: 'BSX', qty: 3416, avg: 73.175000, last: 44.639999, prevClose: 44.32 },
-  { sym: 'CAT', name: 'CATERPILLAR', yh: 'CAT', qty: -240, avg: 981.504457, last: 582.809998, prevClose: 590.01 },
-  { sym: 'COST', name: 'COSTCO', yh: 'COST', qty: -510, avg: 948.973608, last: 1085.520020, prevClose: 1077.06 },
-  { sym: 'DELL', name: 'DELL TECHNOLOGIES', yh: 'DELL', qty: -2060, avg: 381.756528, last: 337.510010, prevClose: 353.01 },
-  { sym: 'FISV', name: 'FISERV', yh: 'FISV', qty: 1543, avg: 64.803733, last: 58.049999, prevClose: 57.53 },
-  { sym: 'GOOG', name: 'ALPHABET', yh: 'GOOG', qty: -4000, avg: 331.486672, last: 293.829987, prevClose: 296.60 },
-  { sym: 'MDT', name: 'MEDTRONIC', yh: 'MDT', qty: 13000, avg: 76.661717, last: 93.629997, prevClose: 93.11 },
-  { sym: 'MU', name: 'MICRON', yh: 'MU', qty: -250, avg: 653.468224, last: 707.049988, prevClose: 731.58 },
-  { sym: 'NFLX', name: 'NETFLIX', yh: 'NFLX', qty: -10000, avg: 73.222288, last: 61.279999, prevClose: 61.02 },
-  { sym: 'NVDA', name: 'NVIDIA', yh: 'NVDA', qty: -800, avg: 158.926723, last: 152.949997, prevClose: 156.67 },
-  { sym: 'OKLO', name: 'OKLO', yh: 'OKLO', qty: -600, avg: 174.296667, last: 22.350000, prevClose: 23.06 },
-  { sym: 'PANW', name: 'PALO ALTO NETWORKS', yh: 'PANW', qty: -2000, avg: 350.932435, last: 390.519989, prevClose: 397.57 },
-  { sym: 'SBUX', name: 'STARBUCKS', yh: 'SBUX', qty: -1200, avg: 114.746808, last: 110.050003, prevClose: 109.47 },
-  { sym: 'UNH', name: 'UNITEDHEALTH', yh: 'UNH', qty: 15834, avg: 294.204548, last: 354.019989, prevClose: 350.60 },
+  { sym: 'AAPL', name: 'APPLE', yh: 'AAPL', qty: -3500, avg: 268.702982, last: 346.670013, prevClose: 350.95 },
+  { sym: 'ASML', name: 'ASML HOLDING', yh: 'ASML', qty: -440, avg: 1564.640070, last: 1318.979980, prevClose: 1311.45 },
+  { sym: 'BSX', name: 'BOSTON SCIENTIFIC', yh: 'BSX', qty: 3416, avg: 73.175000, last: 44.049999, prevClose: 44.09 },
+  { sym: 'CAT', name: 'CATERPILLAR', yh: 'CAT', qty: -240, avg: 981.504457, last: 585.979980, prevClose: 586.16 },
+  { sym: 'COST', name: 'COSTCO', yh: 'COST', qty: -510, avg: 948.973608, last: 1081.150024, prevClose: 1090.29 },
+  { sym: 'DELL', name: 'DELL TECHNOLOGIES', yh: 'DELL', qty: -2060, avg: 381.756528, last: 355.739990, prevClose: 357.15 },
+  { sym: 'FISV', name: 'FISERV', yh: 'FISV', qty: 1543, avg: 64.803733, last: 56.540001, prevClose: 57.20 },
+  { sym: 'GOOG', name: 'ALPHABET', yh: 'GOOG', qty: -4000, avg: 331.486672, last: 283.470001, prevClose: 288.49 },
+  { sym: 'MDT', name: 'MEDTRONIC', yh: 'MDT', qty: 13000, avg: 76.661717, last: 94.389999, prevClose: 94.56 },
+  { sym: 'MU', name: 'MICRON', yh: 'MU', qty: -250, avg: 653.468224, last: 733.780029, prevClose: 719.51 },
+  { sym: 'NFLX', name: 'NETFLIX', yh: 'NFLX', qty: -10000, avg: 73.222288, last: 59.270000, prevClose: 60.20 },
+  { sym: 'NVDA', name: 'NVIDIA', yh: 'NVDA', qty: -800, avg: 158.926723, last: 147.389999, prevClose: 151.72 },
+  { sym: 'OKLO', name: 'OKLO', yh: 'OKLO', qty: -600, avg: 174.296667, last: 22.360001, prevClose: 22.68 },
+  { sym: 'PANW', name: 'PALO ALTO NETWORKS', yh: 'PANW', qty: -2000, avg: 350.932435, last: 439.119995, prevClose: 404.58 },
+  { sym: 'SBUX', name: 'STARBUCKS', yh: 'SBUX', qty: -1200, avg: 114.746808, last: 109.339996, prevClose: 110.01 },
+  { sym: 'UNH', name: 'UNITEDHEALTH', yh: 'UNH', qty: 15834, avg: 294.204548, last: 362.000000, prevClose: 359.25 },
 ]
-const netLiqSeed = 9482910.33
+const netLiqSeed = 9571234.11
 
 /* Thesis map — which positions belong to which bet. Anything unmapped
    falls into IDIO automatically, so new positions never break it.
@@ -402,18 +402,14 @@ function MoonIcon({ age, size = 13 }) {
 /* Schedule from the connected Google Calendar. SCHEDULE_FOR stamps the
    day it was synced for — past that date the panel says so instead of
    showing another day's events as today's. Agent refreshes both daily. */
-const SCHEDULE_FOR = '2026-12-02'
+const SCHEDULE_FOR = '2026-12-03'
 const seedSchedule = [
-  { start: '07:00', end: '08:00', title: 'GMG meeting' },
-  { start: '09:00', end: '09:45', title: 'Run workout (alternating A/B)' },
-  { start: '11:00', end: '12:00', title: 'Haircut with Naomi' },
+  { start: '16:00', end: '16:45', title: 'Neil - Piano lesson', note: 'Online' },
+  { start: '18:30', end: '21:00', title: 'Dinner with Prasad’s and Buziks' },
 ]
 
 /* Week ahead — each row carries its real date so stale days drop off. */
 const seedWeek = [
-  { iso: '2026-12-03', day: 'THU', date: '03', items: [
-    { t: '16:00', s: 'Neil piano lesson' },
-  ]},
   { iso: '2026-12-04', day: 'FRI', date: '04', items: [
     { t: '09:00', s: 'Easy 5K run' },
     { t: '12:00', s: 'Piyush comes over' },
@@ -425,6 +421,7 @@ const seedWeek = [
   { iso: '2026-12-06', day: 'SUN', date: '06', items: [
     { t: '09:45', s: 'Family lighting the wreath' },
     { t: '13:00', s: 'Bengals at Browns' },
+    { t: '19:30', s: 'Dinner with step group' },
   ]},
   { iso: '2026-12-07', day: 'MON', date: '07', items: [
     { t: '07:00', s: 'Greenwich Central Men’s Meeting' },
@@ -437,6 +434,10 @@ const seedWeek = [
     { t: '07:00', s: 'GMG meeting' },
     { t: '09:00', s: 'Run workout (A/B)' },
     { t: '09:00', s: 'APG/Scopia quarterly call', hot: true },
+  ]},
+  { iso: '2026-12-10', day: 'THU', date: '10', items: [
+    { t: '16:00', s: 'Neil piano lesson' },
+    { t: '16:00', s: 'COST earnings (short)', hot: true },
   ]},
 ]
 
