@@ -402,18 +402,15 @@ function MoonIcon({ age, size = 13 }) {
 /* Schedule from the connected Google Calendar. SCHEDULE_FOR stamps the
    day it was synced for — past that date the panel says so instead of
    showing another day's events as today's. Agent refreshes both daily. */
-const SCHEDULE_FOR = '2026-12-05'
+const SCHEDULE_FOR = '2026-12-06'
 const seedSchedule = [
-  { start: '09:00', end: '10:00', title: 'Long run' },
+  { start: '09:45', end: '10:45', title: 'Family lighting the wreath', note: 'Family calendar' },
+  { start: '13:00', end: '14:00', title: 'Bengals at Browns' },
+  { start: '19:30', end: '20:30', title: 'Dinner with step group' },
 ]
 
 /* Week ahead — each row carries its real date so stale days drop off. */
 const seedWeek = [
-  { iso: '2026-12-06', day: 'SUN', date: '06', items: [
-    { t: '09:45', s: 'Family lighting the wreath' },
-    { t: '13:00', s: 'Bengals at Browns' },
-    { t: '19:30', s: 'Dinner with step group' },
-  ]},
   { iso: '2026-12-07', day: 'MON', date: '07', items: [
     { t: '07:00', s: 'Greenwich Central Men’s Meeting' },
     { t: '09:00', s: 'Easy 5K run' },
