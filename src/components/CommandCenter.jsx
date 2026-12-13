@@ -402,10 +402,8 @@ function MoonIcon({ age, size = 13 }) {
 /* Schedule from the connected Google Calendar. SCHEDULE_FOR stamps the
    day it was synced for — past that date the panel says so instead of
    showing another day's events as today's. Agent refreshes both daily. */
-const SCHEDULE_FOR = '2026-12-12'
-const seedSchedule = [
-  { start: '09:00', end: '10:00', title: 'Long run', note: 'Easy 10:45-11:15/mi' },
-]
+const SCHEDULE_FOR = '2026-12-13'
+const seedSchedule = []
 
 /* Week ahead — each row carries its real date so stale days drop off. */
 const seedWeek = [
