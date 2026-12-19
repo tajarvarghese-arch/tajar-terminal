@@ -402,21 +402,14 @@ function MoonIcon({ age, size = 13 }) {
 /* Schedule from the connected Google Calendar. SCHEDULE_FOR stamps the
    day it was synced for — past that date the panel says so instead of
    showing another day's events as today's. Agent refreshes both daily. */
-const SCHEDULE_FOR = '2026-12-18'
+const SCHEDULE_FOR = '2026-12-19'
 const seedSchedule = [
-  { start: '08:00', end: '09:00', title: 'Mavis Discount Tire service', note: '1118 E Putnam Ave, Riverside' },
-  { start: '09:00', end: '09:45', title: 'Easy 5K run' },
-  { start: '10:00', end: '10:30', title: 'Telehealth Meeting', note: 'Evolve Brain Health — Jae Kim' },
-  { start: '10:00', end: '11:00', title: 'Meeting with Jae Kim' },
-  { start: '18:30', end: '20:30', title: 'Holiday Concert I — Music Mundi', note: 'Zoom' },
+  { start: '09:00', end: '10:00', title: 'Long run' },
+  { start: '11:00', end: '13:00', title: 'Holiday Concert II — Music Mundi', note: 'Zoom' },
 ]
 
 /* Week ahead — each row carries its real date so stale days drop off. */
 const seedWeek = [
-  { iso: '2026-12-19', day: 'SAT', date: '19', items: [
-    { t: '09:00', s: 'Long run' },
-    { t: '11:00', s: 'Music Mundi holiday concert II (Zoom)' },
-  ]},
   { iso: '2026-12-21', day: 'MON', date: '21', items: [
     { t: '07:00', s: 'Greenwich Central Men’s Meeting' },
     { t: '09:00', s: 'Easy 5K run' },
@@ -428,6 +421,9 @@ const seedWeek = [
   ]},
   { iso: '2026-12-25', day: 'FRI', date: '25', items: [
     { t: '09:00', s: 'Easy 5K run' },
+  ]},
+  { iso: '2026-12-26', day: 'SAT', date: '26', items: [
+    { t: '09:00', s: 'Long run' },
   ]},
 ]
 
