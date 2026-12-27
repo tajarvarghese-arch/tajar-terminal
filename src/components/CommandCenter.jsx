@@ -16,24 +16,24 @@ import '../styles/command-center.css'
 /* ---------- PORTFOLIO SEED (demoted to a strip) ---------- */
 /* Positions pulled from the connected brokerage; live quotes via /api/quote. */
 const seedBook = [
-  { sym: 'AAPL', name: 'APPLE', yh: 'AAPL', qty: -3500, avg: 268.702982, last: 345.220001, prevClose: 345.67 },
-  { sym: 'ASML', name: 'ASML HOLDING', yh: 'ASML', qty: -440, avg: 1564.640070, last: 1344.160034, prevClose: 1344.54 },
-  { sym: 'BSX', name: 'BOSTON SCIENTIFIC', yh: 'BSX', qty: 3416, avg: 73.175000, last: 47.180000, prevClose: 47.05 },
+  { sym: 'AAPL', name: 'APPLE', yh: 'AAPL', qty: -3500, avg: 268.702982, last: 344.970001, prevClose: 345.67 },
+  { sym: 'ASML', name: 'ASML HOLDING', yh: 'ASML', qty: -440, avg: 1564.640070, last: 1338.000000, prevClose: 1344.54 },
+  { sym: 'BSX', name: 'BOSTON SCIENTIFIC', yh: 'BSX', qty: 3416, avg: 73.175000, last: 47.500000, prevClose: 47.05 },
   { sym: 'CAT', name: 'CATERPILLAR', yh: 'CAT', qty: -240, avg: 981.504457, last: 588.780029, prevClose: 588.78 },
   { sym: 'COST', name: 'COSTCO', yh: 'COST', qty: -510, avg: 948.973608, last: 1051.810059, prevClose: 1051.81 },
-  { sym: 'DELL', name: 'DELL TECHNOLOGIES', yh: 'DELL', qty: -2060, avg: 381.756528, last: 367.970001, prevClose: 369.71 },
+  { sym: 'DELL', name: 'DELL TECHNOLOGIES', yh: 'DELL', qty: -2060, avg: 381.756528, last: 368.000000, prevClose: 369.71 },
   { sym: 'FISV', name: 'FISERV', yh: 'FISV', qty: 1543, avg: 64.803733, last: 50.650002, prevClose: 50.65 },
-  { sym: 'GOOG', name: 'ALPHABET', yh: 'GOOG', qty: -4000, avg: 331.486672, last: 286.989990, prevClose: 289.20 },
+  { sym: 'GOOG', name: 'ALPHABET', yh: 'GOOG', qty: -4000, avg: 331.486672, last: 288.200012, prevClose: 289.20 },
   { sym: 'MDT', name: 'MEDTRONIC', yh: 'MDT', qty: 13000, avg: 76.661717, last: 94.260002, prevClose: 94.26 },
-  { sym: 'MU', name: 'MICRON', yh: 'MU', qty: -250, avg: 653.468224, last: 756.000000, prevClose: 760.19 },
-  { sym: 'NFLX', name: 'NETFLIX', yh: 'NFLX', qty: -10000, avg: 73.222288, last: 65.099998, prevClose: 65.59 },
-  { sym: 'NVDA', name: 'NVIDIA', yh: 'NVDA', qty: -800, avg: 158.926723, last: 140.690002, prevClose: 141.83 },
-  { sym: 'OKLO', name: 'OKLO', yh: 'OKLO', qty: -600, avg: 174.296667, last: 20.719999, prevClose: 20.72 },
-  { sym: 'PANW', name: 'PALO ALTO NETWORKS', yh: 'PANW', qty: -1560, avg: 335.805690, last: 500.950012, prevClose: 500.95 },
+  { sym: 'MU', name: 'MICRON', yh: 'MU', qty: -250, avg: 653.468224, last: 758.880005, prevClose: 760.19 },
+  { sym: 'NFLX', name: 'NETFLIX', yh: 'NFLX', qty: -10000, avg: 73.222288, last: 65.300003, prevClose: 65.59 },
+  { sym: 'NVDA', name: 'NVIDIA', yh: 'NVDA', qty: -800, avg: 158.926723, last: 141.800003, prevClose: 141.83 },
+  { sym: 'OKLO', name: 'OKLO', yh: 'OKLO', qty: -600, avg: 174.296667, last: 20.709999, prevClose: 20.72 },
+  { sym: 'PANW', name: 'PALO ALTO NETWORKS', yh: 'PANW', qty: -1560, avg: 335.805690, last: 502.500000, prevClose: 500.95 },
   { sym: 'SBUX', name: 'STARBUCKS', yh: 'SBUX', qty: -1200, avg: 114.746808, last: 106.660004, prevClose: 106.66 },
-  { sym: 'UNH', name: 'UNITEDHEALTH', yh: 'UNH', qty: 15834, avg: 294.204548, last: 350.350006, prevClose: 350.35 },
+  { sym: 'UNH', name: 'UNITEDHEALTH', yh: 'UNH', qty: 15834, avg: 294.204548, last: 350.200012, prevClose: 350.35 },
 ]
-const netLiqSeed = 9968347.75
+const netLiqSeed = 9965477.93
 
 /* Thesis map — which positions belong to which bet. Anything unmapped
    falls into IDIO automatically, so new positions never break it.
@@ -402,16 +402,13 @@ function MoonIcon({ age, size = 13 }) {
 /* Schedule from the connected Google Calendar. SCHEDULE_FOR stamps the
    day it was synced for — past that date the panel says so instead of
    showing another day's events as today's. Agent refreshes both daily. */
-const SCHEDULE_FOR = '2026-12-26'
+const SCHEDULE_FOR = '2026-12-27'
 const seedSchedule = [
-  { start: '09:00', end: '09:35', title: 'Run W2 Long: 2 × (15 / 1)' },
+  { start: '09:05', end: '11:06', title: 'Flight to New York (DL 5149)', note: 'Cincinnati CVG' },
 ]
 
 /* Week ahead — each row carries its real date so stale days drop off. */
 const seedWeek = [
-  { iso: '2026-12-27', day: 'SUN', date: '27', items: [
-    { t: '09:05', s: 'Flight to New York (DL 5149, CVG)' },
-  ]},
   { iso: '2026-12-28', day: 'MON', date: '28', items: [
     { t: '07:00', s: 'Greenwich Central Men’s Meeting' },
   ]},
@@ -434,6 +431,9 @@ const seedWeek = [
   { iso: '2027-01-02', day: 'SAT', date: '2', items: [
     { t: '09:00', s: 'Run W3 Long: 35 min easy' },
     { t: '19:15', s: 'Dinner: The Turtle Club' },
+  ]},
+  { iso: '2027-01-03', day: 'SUN', date: '3', items: [
+    { t: '15:52', s: 'Flight to New York (B6 602, RSW)' },
   ]},
 ]
 
